@@ -1,3 +1,6 @@
+# [ POST ] 설계 및 고민
+<br>
+
 ## Consider
 - Image upload
 - tagging 좌표
